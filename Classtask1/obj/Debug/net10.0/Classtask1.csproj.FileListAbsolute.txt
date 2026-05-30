@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\bin\Debug\net10.0\Classtask1.exe
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\bin\Debug\net10.0\Classtask1.deps.json
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\bin\Debug\net10.0\Classtask1.runtimeconfig.json
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\bin\Debug\net10.0\Classtask1.dll
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\bin\Debug\net10.0\Classtask1.pdb
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.AssemblyInfo.cs
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.dll
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\refint\Classtask1.dll
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.pdb
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\Classtask1.genruntimeconfig.cache
+C:\Users\Dell\Desktop\W8-Day2\Classtask1\obj\Debug\net10.0\ref\Classtask1.dll

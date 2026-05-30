@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\bin\Debug\net10.0\HomeTask.exe
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\bin\Debug\net10.0\HomeTask.deps.json
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\bin\Debug\net10.0\HomeTask.runtimeconfig.json
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\bin\Debug\net10.0\HomeTask.dll
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\bin\Debug\net10.0\HomeTask.pdb
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.AssemblyInfo.cs
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.dll
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\refint\HomeTask.dll
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.pdb
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\HomeTask.genruntimeconfig.cache
+C:\Users\Dell\Desktop\W8-Day2\HomeTask\obj\Debug\net10.0\ref\HomeTask.dll
